@@ -18,22 +18,23 @@ How to build the kernel image:
 Boot the kernel image with device tree support
 How to build the kernel image:
 1. Build the kernel compile configuration:
-# make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- a600_defconfig
+### # make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- a600_defconfig
 
 (Optional) If you want to execute trust application, please select a600_trustzone_defconfig.
 
 (Optional) If you want to change a kernel compile configuration, you can execute a make target, such as menuconfig.
 
-# make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- menuconfig
+### # make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- menuconfig
 
 2. Build the kernel image:
-# make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- --jobs=$(nproc --all)
+### # make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- --jobs=$(nproc --all)
 
 3. Generate the uImage via mkimage
-# u-boot/tools/mkimage -A arm64 -O linux -C none -T kernel -a 0x83080000 -e 0x83080000 -n Linux-5.10 -d arch/arm64/boot/Image arch/arm64/boot/uImage
+### # u-boot/tools/mkimage -A arm64 -O linux -C none -T kernel -a 0x83080000 -e 0x83080000 -n Linux-5.10 -d arch/arm64/boot/Image arch/arm64/boot/uImage
 
 4. Get the uImage and faraday-a600_trustzone.dtb from following path:
-arch/arm64/boot/uImage
+
+### arch/arm64/boot/uImage
 
 ###  arch/arm64/boot/dts/faraday/faraday-a600_trustzone.dtb
 
