@@ -35,11 +35,12 @@ How to build the kernel image:
 4. Get the uImage and faraday-a600_trustzone.dtb from following path:
 arch/arm64/boot/uImage
 
-# arch/arm64/boot/dts/faraday/faraday-a600_trustzone.dtb
+###  arch/arm64/boot/dts/faraday/faraday-a600_trustzone.dtb
 
 Boot the kernel image with device tree support
 You can boot the kernel image via u-boot, which can built by yourself and please refer to the Uboot User Guide. After downloading u-boot, uImage, and faraday-a600_trustzone.dtb to target system, use bootm to start booting.
 
-# bootm <address-of-image> - <address-of-dtb>
+###  bootm <address-of-image> - <address-of-dtb>
+
 
 
