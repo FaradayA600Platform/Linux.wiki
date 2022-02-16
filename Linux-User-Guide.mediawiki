@@ -40,7 +40,6 @@ You can boot the kernel image via u-boot, which can built by yourself and please
 
 # bootm <address-of-image> - <address-of-dtb>
 
-You will get following message from debug console:
 
 
 
