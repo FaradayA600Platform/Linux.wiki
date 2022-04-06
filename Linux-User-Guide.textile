@@ -41,7 +41,7 @@ You can boot the kernel image via u-boot, which can built by yourself and please
 Example: bootm "address-of-image" - "address-of-dtb"
 
 
-.......
+
 
 
 
