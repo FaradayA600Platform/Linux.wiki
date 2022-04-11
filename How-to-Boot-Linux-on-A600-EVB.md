@@ -1,0 +1,1 @@
+[How to Boot Linux on A600 EVB](https://github.com/FaradayA600Platform/A600/blob/main/BootingLinuxonA600EVB.pdf)
