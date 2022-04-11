@@ -10,13 +10,6 @@ Download from Linaro website: gcc-linaro-6.5.0-2018.12-i686_aarch64-linux-gnu
 
 How to build the kernel image:
 1. Build the kernel compile configuration:
-2. Build the kernel image:
-3. Generate the uImage via mkimage
-4. Get the uImage and faraday-a600_trustzone.dtb from following path:
-Boot the kernel image with device tree support
-
-How to build the kernel image:
-1. Build the kernel compile configuration:
 # make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- a600_defconfig
 
 (Optional) If you want to execute trust application, please select a600_trustzone_defconfig.
